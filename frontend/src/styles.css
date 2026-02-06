@@ -150,8 +150,8 @@ input::placeholder { color: rgba(233, 236, 255, 0.35); }
 }
 
 .outfits {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 12px;
 }
 
