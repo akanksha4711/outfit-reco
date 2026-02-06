@@ -1,0 +1,58 @@
+[
+  {
+    "sku_id": "MB-001",
+    "title": "Slim Fit Black Jeans",
+    "lowest_price": 1999,
+    "brand_name": "MockBrand",
+    "category": "apparel",
+    "sub_category": "bottomwear",
+    "product_type": "jeans",
+    "gender": "men",
+    "description": "Versatile black denim jeans for casual outfits.",
+    "tags_raw": "[\"black\",\"casual\",\"classic\",\"all-season\"]",
+    "featured_image": "https://placehold.co/600x600?text=Black+Jeans",
+    "sector": "apparel"
+  },
+  {
+    "sku_id": "MB-002",
+    "title": "Beige Chinos",
+    "lowest_price": 1899,
+    "brand_name": "MockBrand",
+    "category": "apparel",
+    "sub_category": "bottomwear",
+    "product_type": "chinos",
+    "gender": "men",
+    "description": "Neutral chinos that pair well with most tops.",
+    "tags_raw": "[\"beige\",\"casual\",\"smart\",\"all-season\"]",
+    "featured_image": "https://placehold.co/600x600?text=Beige+Chinos",
+    "sector": "apparel"
+  },
+  {
+    "sku_id": "MB-003",
+    "title": "Navy Tailored Trousers",
+    "lowest_price": 2499,
+    "brand_name": "MockBrand",
+    "category": "apparel",
+    "sub_category": "bottomwear",
+    "product_type": "trousers",
+    "gender": "men",
+    "description": "Tailored trousers suitable for office and smart casual.",
+    "tags_raw": "[\"navy\",\"formal\",\"office\",\"all-season\"]",
+    "featured_image": "https://placehold.co/600x600?text=Navy+Trousers",
+    "sector": "apparel"
+  },
+  {
+    "sku_id": "MB-004",
+    "title": "Olive Cargo Pants",
+    "lowest_price": 2299,
+    "brand_name": "MockBrand",
+    "category": "apparel",
+    "sub_category": "bottomwear",
+    "product_type": "cargo",
+    "gender": "men",
+    "description": "Streetwear-friendly cargo pants.",
+    "tags_raw": "[\"olive\",\"streetwear\",\"casual\",\"all-season\"]",
+    "featured_image": "https://placehold.co/600x600?text=Olive+Cargos",
+    "sector": "apparel"
+  }
+]
